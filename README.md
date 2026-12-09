@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/banner.png" width="100%" alt="Daniil Nazarov. NAZAROFF.STUDIO, a software studio"></p>
 
-I build software at [NAZAROFF.STUDIO](https://nazaroff.studio), a software studio. Mostly Mac apps, sometimes an iPhone app, and once an add-in for a graphing calculator.
+I build software at [NAZAROFF.STUDIO](https://nazaroff.studio), a software studio. Mostly Mac apps, sometimes an iPhone app, and a set of add-ins for a graphing calculator.
 
 <p>
   <a href="https://uncorkmac.com"><img src="assets/uncork.png" width="49%" alt="Uncork. macOS, released. Windows games from your Steam library on a Mac with Apple Silicon."></a>
@@ -28,6 +28,9 @@ I build software at [NAZAROFF.STUDIO](https://nazaroff.studio), a software studi
 | **Thrum** | [source](https://github.com/aonetimeusername/thrum) · [download](https://github.com/aonetimeusername/thrum/releases/latest) · [about](https://nazaroff.studio/thrum) |
 | **MathLink** | [source](https://github.com/aonetimeusername/mathlink) · [download](https://github.com/aonetimeusername/mathlink/releases/latest) · [about](https://nazaroff.studio/mathlink) |
 | **ChemLink** | [source](https://github.com/aonetimeusername/chemlink) · [download](https://github.com/aonetimeusername/chemlink/releases/latest) · [about](https://nazaroff.studio/chemlink) |
+| **BioLink** | [source](https://github.com/aonetimeusername/biolink) · [download](https://github.com/aonetimeusername/biolink/releases/latest) |
+| **EconLink** | [source](https://github.com/aonetimeusername/econlink) · [download](https://github.com/aonetimeusername/econlink/releases/latest) |
+| **PhysLink** | [source](https://github.com/aonetimeusername/physlink) · [download](https://github.com/aonetimeusername/physlink/releases/latest) |
 | **Massa** | [about](https://nazaroff.studio/massa) |
 | **Vibe Coder** | [about](https://nazaroff.studio/vibecoder) |
 | **Animation** | [the series](https://nazaroff.studio/animations) · [the engine](https://github.com/aonetimeusername/anim-template) |
